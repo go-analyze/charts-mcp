@@ -5,7 +5,7 @@ go 1.26.7
 require (
 	github.com/go-analyze/bulk v0.1.6
 	github.com/go-analyze/charts v0.6.4
-	github.com/mark3labs/mcp-go v1.6.0
+	github.com/mark3labs/mcp-go v1.9.0
 	github.com/stretchr/testify v1.12.1
 )
 
@@ -20,4 +20,5 @@ require (
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/image v0.45.0 // indirect
 	golang.org/x/text v0.41.0 // indirect
+	golang.org/x/time v0.14.0 // indirect
 )
